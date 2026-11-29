@@ -1,0 +1,10 @@
+.DS_Store
+att48_ga
+__pycache__/
+
+# Documentación entregada por separado (Word)
+docs/
+
+# Resultados regenerables con `python3 ajuste/ajuste.py`
+ajuste/resultados.md
+ajuste/resultados.csv
