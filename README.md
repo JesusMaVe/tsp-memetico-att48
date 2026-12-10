@@ -9,6 +9,7 @@ La configuración final alcanza el óptimo publicado de **10628**.
 
 - Compilador de C++17 (`g++` o `clang++`)
 - Python 3 (solo para reproducir el ajuste)
+- matplotlib (solo para `make dibujar`): `python3 -m venv .venv && .venv/bin/pip install matplotlib`
 
 ## Compilación y ejecución
 
@@ -25,6 +26,12 @@ python3 ajuste/ajuste.py                              # barrido y regenera resul
 python3 ajuste/verificar.py att48.tsp att48.opt.tour  # imprime 10628
 ```
 
+## Dibujar el recorrido
+
+```bash
+make dibujar   # ejecuta el AG y guarda el mejor recorrido en recorrido.png
+```
+
 ## Estructura
 
 | Archivo | Contenido |
@@ -34,3 +41,4 @@ python3 ajuste/verificar.py att48.tsp att48.opt.tour  # imprime 10628
 | `att48.opt.tour` | Recorrido óptimo publicado |
 | `ajuste/ajuste.py` | Barrido de parámetros (fases A, B y C) |
 | `ajuste/verificar.py` | Verificador independiente de recorridos |
+| `ajuste/dibujar.py` | Dibuja un recorrido con matplotlib |

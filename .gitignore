@@ -8,3 +8,5 @@ docs/
 # Resultados regenerables con `python3 ajuste/ajuste.py`
 ajuste/resultados.md
 ajuste/resultados.csv
+recorrido.png
+.venv/
